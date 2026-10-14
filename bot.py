@@ -6,8 +6,8 @@ from aiogram import Bot, Dispatcher
 from aiogram.filters import Command, CommandStart
 from aiogram.types import Message
 
-TELEGRAM_TOKEN = "8585222970:AAFJ-VBb29pWSOXduKRM4wFF7idzyAsgzYI"
-UNSPLASH_CLIENT_ID = "xgcp4ZpLwikw2CbDI9rhx8ZOWMFJ9jL9IlivRdqKwyo"
+TELEGRAM_TOKEN = "**************"
+UNSPLASH_CLIENT_ID = "**************"
 
 bot = Bot(token=TELEGRAM_TOKEN)
 dp = Dispatcher()
